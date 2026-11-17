@@ -2,8 +2,52 @@ body {
     height: 100%;
     width: 100%;
     padding: 0;
+    margin: 0;
     border: none;
     display: flex;
     flex-direction: column-reverse;
     align-items: center;
+    background-color: rgb(0, 0, 70);
+}
+
+.barra-hp {
+    display: flex;
+    height: 35px;
+    width: 90%;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border-radius: 25px;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(25deg, green, lime);
+}
+
+.maos {
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.200);
+    height: 150px;
+    width: 90%;
+}
+
+.campos {
+    display: flex;
+    background-color: rgba(255, 0, 0, 0.400);
+    height: 200px;
+    width: 90%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#campo-1 {
+    margin-top: 25px;
+}
+
+#campo-2 {
+    margin-bottom: 25px;
+}
+
+.slot-carta {
+    background-color: rgba(0, 0, 0, 0.100);
+    height: 150px;
+    width: 100px;
 }
